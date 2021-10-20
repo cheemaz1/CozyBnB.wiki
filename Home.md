@@ -3,7 +3,7 @@ Welcome to the AirBnB-MVP wiki!
 ## BnB Design Docs 
 
 + [MVP List](https://github.com/cheemaz1/AirBnB-MVP/wiki/MVP-List)
-+ [Schema] (https://github.com/cheemaz1/AirBnB-Clone/wiki/Schema)
++ [Schema](https://github.com/cheemaz1/AirBnB-Clone/wiki/Schema)
 + Backend Routes
 + Sample State
 + Frontend Routes
