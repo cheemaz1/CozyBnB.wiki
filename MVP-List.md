@@ -4,11 +4,12 @@ AirBnB is a clone of AirBnB - a social
 ### 2. Splash/User Authentication (2 days)
 + Users can register, log in & logout
 + Users have access to a demo account for full site access
++ Users cannot have access to all features without logging in 
 
-### 3. Posts (2 days)
-+ Logged in users can create house posts to host 
-+ Logged in users can edit posts that they previously created 
-+ Logged in users can view posts that have been created 
+### 3. Homes (2 days)
++ Logged in users can create homes to host 
++ Logged in users can edit homes that they previously created 
++ Logged in users can view homes that have been created 
 
 ### 4. Bookings (2 days)
 + Logged in users can book houses
