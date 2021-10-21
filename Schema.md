@@ -19,11 +19,11 @@
 + index on session_token, unique: true 
 
 
-## `houses`
+## `homes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `house_name` | string    | not null, indexed, unique      |
+| `home_name`  | string    | not null, indexed, unique      |
 | `location`   | string    | not null, indexed              |
 | `owner_id`   | string    | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
