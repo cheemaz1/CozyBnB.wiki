@@ -20,5 +20,6 @@ AirBnB is a clone of AirBnB - a social
 
 ### 6. Search (2 days)
 + Users can search houses by city 
++ Users can search using google maps 
 
 ### 7. Production README (0.5 days)
