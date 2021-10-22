@@ -1,4 +1,4 @@
-  Entities: {
+
     users: {
       3: {
         id: 3,
@@ -79,4 +79,4 @@
       login: ["Incorrect username/password"],
       reviewForm: ["Review body cannot be blank"]
     }
-  }
+  
