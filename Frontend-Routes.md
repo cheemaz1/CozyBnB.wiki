@@ -1,0 +1,13 @@
+`/login`
+++
+`/signup`
+++
+`/feed`
+++
+`/users/:user_id`
+++
+`/homes/new`
+++
+`/homes/new`
+`/homes/new`
+`/homes/new`
