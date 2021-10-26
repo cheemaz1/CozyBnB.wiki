@@ -1,22 +1,22 @@
 ### `/login`
-++ Session Form
++ Session Form
 ### `/signup`
-++ Session Form
++ Session Form
 ### `/feed`
-++ Homes Index
++ Homes Index
 ### `/users/:user_id`
-++ User Profile, Homes Index
++ User Profile, Homes Index
 ### `/homes/new`
-++ HomeForm
++ HomeForm
 ### `/homes/:spotId`
-++ HomeShow
++ HomeShow
 ### `/homes/:spotId/edit`
-++ HomeForm
++ HomeForm
 ### `/homes/:bookingId`
-++ BookingShow
++ BookingShow
 ### `/homes/:bookingId/edit`
-++ BookingForm
++ BookingForm
 ### `/homes/:reviewId`
-++ ReviewShow
++ ReviewShow
 ### `/homes/:reviewId/edit`
-++ ReviewForm
++ ReviewForm
