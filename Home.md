@@ -6,4 +6,4 @@ Welcome to the AirBnB-MVP wiki!
 + [Schema](https://github.com/cheemaz1/AirBnB-Clone/wiki/Schema)
 + Backend Routes
 + [Sample State](https://github.com/cheemaz1/AirBnB-Clone/wiki/Sample-State)
-+ Frontend Routes
++ [Frontend Routes](https://github.com/cheemaz1/AirBnB-Clone/wiki/Frontend-Routes)
