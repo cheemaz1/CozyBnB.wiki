@@ -39,8 +39,6 @@
 | `house_id`   | integer   | not null, indexed, foreign key |
 | `user_id`    | string    | not null, indexed, foreign key |
 | `check_in`   | date      | not null                       |
-| `edit`       | date      |                                |
-| `cancel`     | boolean   |                                |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
