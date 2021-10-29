@@ -1,5 +1,5 @@
 
-    { 
+    { entities: 
       users: {
       3: {
         id: 3,
@@ -8,8 +8,7 @@
         first_name: "Daniel",
         last_name: "Phantom",
         birthday: 12-12-1990,
-        password_digest: "",
-        session_token: ""
+     
       }
       4: {
         id: 4,
@@ -18,10 +17,9 @@
         first_name: "Mike",
         last_name: "Tyson",
         birthday: 01-20-1995,
-        password_digest: "",
-        session_token: ""
+        
       }
-    spots: {
+    homes: {
       1: {
         id: 1,
         spot_name: "A",
@@ -73,6 +71,7 @@
       }
 
     }
+    ui: { modal: 'login' }
 
     session: { currentUserId: 3 }
 
