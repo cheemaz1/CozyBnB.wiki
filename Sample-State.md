@@ -1,5 +1,6 @@
 
-    {users: {
+    { 
+      users: {
       3: {
         id: 3,
         username: "user1",
@@ -79,5 +80,4 @@
       login: ["Incorrect username/password"],
       reviewForm: ["Review body cannot be blank"]
     }
-  
-}
+  }
