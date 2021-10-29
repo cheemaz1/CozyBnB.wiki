@@ -1,6 +1,6 @@
 
-{
-    users: {
+    {
+users: {
       3: {
         id: 3,
         username: "user1",
