@@ -1,7 +1,12 @@
+
+***
 ### HTML 
 + `GET /` #root 
 
 ### API Endpoints 
+
+***
+
 ### USERS
 + `GET /api/users` - returns user information of homes and for the User Search feature
 + `GET /api/users/:user_id` - user show page 
@@ -22,6 +27,7 @@
 + `POST /api/reviews` - creates a review
 + `PATCH /api/reviews/:id` - edits a review
 + `DELETE /api/reviews/:id` - removes a review
-SESSION 
+SESSION
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
+
