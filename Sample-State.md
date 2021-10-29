@@ -79,5 +79,5 @@
     errors: {
       login: ["Incorrect username/password"],
       reviewForm: ["Review body cannot be blank"]
-    }
-  }
+    }}
+  
