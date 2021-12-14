@@ -11,11 +11,11 @@
 + `GET /api/users/:user_id` - user show page 
 + `POST /api/users` - sign up
 ### HOMES
-+ `GET /api/homes` returns queried homes 
-+ `GET /api/homes/:id` - returns homes
-+ `POST /api/homes` - creates a home
-+ `PATCH /api/homes/:id` - edit a home
-+ `DELETE /api/homes/:id` - remove a home
++ `GET /api/listings` returns queried homes 
++ `GET /api/listings/:id` - returns homes
++ `POST /api/listings` - creates a home
++ `PATCH /api/listings/:id` - edit a home
++ `DELETE /api/listings/:id` - remove a home
 ### BOOKINGS
 + `GET /api/bookings` - show all the bookings of the user
 + `GET /api/bookings/:id` - show a specific booking
