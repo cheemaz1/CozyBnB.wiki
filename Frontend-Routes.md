@@ -2,19 +2,19 @@
 + Homes Index
 ### `/users/:user_id`
 + User Profile, Homes Index
-### `/homes/new`
+### `/listings/new`
 + HomeForm
 + AuthRoute - User must log in 
-### `/homes/:spotId`
-+ HomeShow
-### `/homes/:spotId/edit`
-+ HomeForm
-### `/homes/:bookingId`
+### `/listings/:spotId`
++ ListingsShow
+### `/listings/:spotId/edit`
++ ListingForm
+### `/listings/:bookingId`
 + BookingShow
 + AuthRoute - User must log in 
-### `/homes/:bookingId/edit`
+### `/listings/:bookingId/edit`
 + BookingForm
-### `/homes/:reviewId`
+### `/listings/:reviewId`
 + ReviewShow
-### `/homes/:reviewId/edit`
+### `/listings/:reviewId/edit`
 + ReviewForm
